@@ -14,36 +14,37 @@ This sample demonstrates how to automatically select the existing text in a cell
 
 ## Prerequisites
 
-- Visual Studio 2026 or Visual Studio Code
-- .NET 10 SDK
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## How to run the project
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download this repository.
-2. Open `CellTextSelect.sln` located at the repository root.
-3. Restore all NuGet packages.
-4. Set the appropriate startup project from the solution if required.
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+* Checkout this project to a location in your disk.
+* Open the project (`CellTextSelect.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Stay in the repository root, where `CellTextSelect.csproj` is located.
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `CellTextSelect.csproj` file is located.
+* Restore the project dependencies:
 
 ```bash
 dotnet restore
+```
+
+* Run the application:
+
+```bash
 dotnet run
 ```
 
-4. Open the local application URL displayed after the application starts.
-
-## Project Structure
-
-- `Components/Pages/Home.razor` — contains the page that renders the Syncfusion Blazor DataGrid editing scenario.
+Open the URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
