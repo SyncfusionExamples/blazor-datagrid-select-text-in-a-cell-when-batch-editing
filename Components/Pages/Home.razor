@@ -1,7 +1,7 @@
 ﻿@page "/"
 
 @using Syncfusion.Blazor.Grids
-@inject IJSRuntime JSRunTime;
+@inject IJSRuntime JSRunTime
 <SfGrid  ID="BatchGrid" DataSource="@Orders"  AllowPaging="true" Toolbar="@(new List<string>() { "Add", "Edit", "Delete", "Cancel", "Update" })" Height="315">
     <GridEvents RowSelected="RowSelected" OnCellEdit="OnCellEdit" TValue="Order"></GridEvents>
     <GridEditSettings AllowAdding="true" AllowEditing="true" AllowDeleting="true" Mode="EditMode.Batch"></GridEditSettings>
